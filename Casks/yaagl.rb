@@ -1,6 +1,6 @@
 cask "yaagl" do
-  version "0.4.0"
-  sha256 "7d8be6ace5161d061e8f8e9839f5f18ee2dc7e86a0f529e2d197f53697881687"
+  version "0.4.1"
+  sha256 "4fe4cec6762f8c1c7b2774e88994f6aa5d1852fff6c9d8c148602ba2580417d9"
 
   url "https://github.com/yaagl/yet-another-anime-game-launcher/releases/download/#{version}/Yaagl.app.tar.gz"
   name "Yaagl"
@@ -12,7 +12,7 @@ cask "yaagl" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "Yaagl.app"
 
